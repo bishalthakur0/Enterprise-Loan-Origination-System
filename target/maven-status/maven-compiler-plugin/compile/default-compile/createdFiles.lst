@@ -1,0 +1,5 @@
+com\example\loan\EnterpriseLoanOriginationSystemApplication.class
+com\example\loan\repository\LoanApplicationRepository.class
+com\example\loan\service\LoanApplicationService.class
+com\example\loan\controller\LoanApplicationController.class
+com\example\loan\model\LoanApplication.class
